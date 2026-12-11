@@ -1,0 +1,2 @@
+info: POST posts {"timestamp":"2026-12-11 14:26:59"}
+info: Response: 201 {"timestamp":"2026-12-11 14:26:59"}
