@@ -1,0 +1,2 @@
+info: GET users/1 {"timestamp":"2027-01-01 06:04:42"}
+info: Response: 200 {"timestamp":"2027-01-01 06:04:42"}
